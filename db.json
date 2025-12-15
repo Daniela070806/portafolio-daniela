@@ -1,0 +1,32 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Cómo construir una lista de tareas con React y JSON Server",
+      "date": "2025-04-10",
+      "content": "En este tutorial aprenderás a crear una aplicación CRUD completa utilizando React y JSON Server. Esta combinación es perfecta para prototipar aplicaciones y entender los fundamentos del desarrollo full-stack.\n\n**Paso 1: Configuración del proyecto**\n\nPrimero, crea un nuevo proyecto con Vite:\nnpm create vite@latest todo-app -- --template react\ncd todo-app\nnpm install\n\nInstala las dependencias necesarias:\nnpm install axios react-router-dom\n\n**Paso 2: Configurar JSON Server**\n\nCrea un archivo db.json en la raíz del proyecto con algunos datos iniciales.\n\n**Paso 3: Configurar Axios**\n\nCrea un archivo src/api/client.js para centralizar las peticiones HTTP.\n\n**Paso 4: Crear un Custom Hook**\n\nLos custom hooks son una excelente manera de organizar la lógica de tu aplicación. Crea src/hooks/useTodos.js para manejar todas las operaciones CRUD.\n\n**Paso 5: Crear el componente TodoList**\n\nEste custom hook encapsula toda la lógica de comunicación con la API, haciendo que tu componente sea más limpio y reutilizable.\n\n**Conclusión**\n\nHas aprendido a crear una aplicación CRUD completa utilizando React, JSON Server y Axios. Esta arquitectura es escalable y te prepara para trabajar con APIs RESTful reales."
+    },
+    {
+      "id": 2,
+      "title": "Análisis de la propuesta 'Temporal' en TC39",
+      "date": "2025-04-12",
+      "content": "La propuesta Temporal es una de las más esperadas en el ecosistema de JavaScript. Actualmente en Stage 3 del proceso TC39, esta propuesta busca reemplazar el problemático objeto Date con una API moderna y más intuitiva para trabajar con fechas y tiempos.\n\n**¿Qué problema resuelve?**\n\nEl objeto Date de JavaScript ha sido históricamente una fuente de frustración para los desarrolladores. Algunos de sus problemas principales incluyen:\n\n1. Mutabilidad: Los objetos Date son mutables\n2. API confusa: Métodos inconsistentes\n3. Zona horaria limitada: Solo UTC y local\n4. Aritmética de fechas complicada\n5. Parsing inconsistente entre navegadores\n\n**¿Cómo funciona Temporal?**\n\nTemporal introduce varios tipos inmutables especializados como Temporal.Instant, Temporal.PlainDate, Temporal.PlainTime, etc.\n\n**¿Por qué es relevante?**\n\n1. Inmutabilidad por defecto\n2. Precisión hasta nanosegundos\n3. Internacionalización nativa\n4. API intuitiva\n5. Reducción de dependencias externas\n\n**Mi opinión crítica**\n\nTemporal es una adición necesaria que resolverá problemas reales. Aunque tiene una curva de aprendizaje, los beneficios superan los costos. Recomiendo a todos familiarizarse con esta propuesta."
+    }
+  ],
+  "experiencia": [
+    {
+      "id": 1,
+      "cargo": "Gestión de Archivo",
+      "institucion": "GOBIERNO AUTÓNOMO DESCENTRALIZADO MUNICIPAL DEL TENA",
+      "periodo": "2024 - 2025",
+      "descripcion": "Organización, clasificación y resguardo de documentos físicos y digitales."
+    },
+    {
+      "id": 2,
+      "cargo": "Ayuda Comunitaria - Casa Somos",
+      "institucion": "PONTIFICIA UNIVERSIDAD CATÓLICA DEL ECUADOR",
+      "periodo": "2022 - 2023",
+      "descripcion": "Capacitación a adultos mayores y asesoramiento en la obtención de permisos digitales y trámites en línea."
+    }
+  ]
+}
